@@ -1,0 +1,633 @@
+@media (max-width:600px) {
+     /* custom */
+     .navbar-toggler {
+        padding: var(--bs-navbar-toggler-padding-y) var(--bs-navbar-toggler-padding-x);
+        font-size: var(--bs-navbar-toggler-font-size);
+        line-height: 1;
+        color: var(--bs-navbar-color);
+        background-color: #ffffff;
+        border: var(--bs-border-width) solid var(--bs-navbar-toggler-border-color);
+        border-radius: var(--bs-navbar-toggler-border-radius);
+        transition: var(--bs-navbar-toggler-transition);
+    }
+    .bannar .heading h2 {
+        padding-bottom: 3px;
+        color: white;
+        font-family: "Poppins", serif;
+        margin-right:0;
+        font-size: 20px;
+        font-weight: 500;
+    }
+    .header .navbar-brand {
+        font-family: "Poppins", serif;
+        font-size: 20px;
+        font-weight: 500;
+        color: white;
+    }
+    .bannar .heading h1 {
+        color: #0D7148;
+        /* padding-bottom: 3px; */
+        font-weight: 600;
+        font-size: 28px;
+        padding: 1px 0;
+    }
+    .bannar .heading h3 {
+        color: rgb(255, 255, 255);
+        font-family: "Poppins", serif;
+        margin-right: 190px;
+        font-size: 20px;
+        font-weight: 300;
+        /* margin-bottom: -5px; */
+    }
+    .bannar .heading h2 {
+        /* padding-bottom: 0px; */
+        color: #0D7148;
+        font-family: "Poppins", serif;
+        /* margin-right: 0; */
+        font-size: 22px;
+        font-weight: 600;
+    }
+    .bannar .image img {
+        width: 100%;
+        padding: 15px 40px;
+    }
+    .bannar .icon ul li {
+        margin: -5px !important;
+    }
+
+    .bannar .icon .i-one img {
+        width: 70%;
+    }
+    .bannar .icon .i-two img {
+        width: 70%;
+    }
+    .bannar .icon .i-there img {
+        width: 70%;
+    }
+    .bannar .icon .i-four img {
+        width: 70%;
+    }
+    .bannar .icon {
+        margin-top: 1px;
+        margin-bottom: -9px;
+    }
+    .bannar .button a {
+        text-decoration: none;
+        color: white;
+        background: rgb(58, 116, 79);
+        background: linear-gradient(97deg, rgba(58, 116, 79, 1) 35%, rgba(97, 196, 133, 1) 100%);
+        font-family: "Poppins", serif;
+        font-size: 12px;
+        padding: 5px 10px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .bannar .icon {
+        padding-top: 10px;
+    }
+    .about-us .points h2 {
+        font-size: 24px;
+        font-weight: 600;
+        /* margin-top: 10px; */
+        padding-top: 20px;
+        /* padding-bottom: 40px !important; */
+        font-family: "Poppins", serif;
+        color: #1479EF;
+        /* background: -webkit-linear-gradient(#32754a, #61c484);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent; */
+    }
+    .about-us .dowload {
+        padding-top: 10px !important;
+    }
+    .about-us .points p {
+        font-size: 14px;
+        font-family: "Poppins", serif;
+        margin-right: 8px;
+        margin-left: 8px;
+        /* padding-bottom: 10px; */
+        text-align: justify;
+    }
+    .about-us {
+        width: 100%;
+        padding: 120px 0;
+    }
+    .about-us .points a {
+        text-decoration: none;
+        background-color: #1479EF;
+        color: white;
+        /* background: rgb(58, 116, 79);
+        background: linear-gradient(97deg, rgba(58, 116, 79, 1) 35%, rgba(97, 196, 133, 1) 100%); */
+        font-family: "Poppins", serif;
+        font-size: 12px;
+        padding: 7px 12px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    /* .about-us .dowload {
+        margin-top: -15px;
+    } */
+    .Skills .heading h2 {
+        font-size: 24px;
+        font-weight: 600;
+    }
+.skills {
+    padding: 35px 0px !important;
+}
+/* .bac .imagework-1 h4 {
+    position: absolute;
+    font-family: "Poppins", serif;
+    top: 20px;
+    right: 25px;
+    font-size: 12px;
+    font-weight: 300;
+    color: white;
+    padding: 5px 10px;
+    border: 2px solid white;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+.bac .imagework-2 h4 {
+    position: absolute;
+    font-family: "Poppins", serif;
+    top: 20px;
+    right: 25px;
+    font-size: 12px;
+    font-weight: 300;
+    color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    border: 2px solid white;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+.bac .imagework-3 h4 {
+    position: absolute;
+    font-family: "Poppins", serif;
+    top: 20px;
+    right: 25px;
+    font-size: 12px;
+    font-weight: 300;
+    color: rgb(255, 255, 255);
+    padding: 3px 10px;
+    border: 2px solid white;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+} */
+    /* .container-1 {
+        padding: none;
+      } */
+    /* .works .one .li-one {
+        padding-bottom: 13px;
+    }
+    .works .one .li-two {
+        padding-bottom: 8px;
+    }
+    .works .one .li-three {
+        padding-top: 5px;
+    } */
+    /* .contact .line {
+        border-right: none;
+        padding-right: 45px;
+        padding-left: 45px;
+    } */
+     /* service */
+        .education .edu .one h4 {
+            font-size: 26px;
+            font-family: "Poppins", serif;
+            color: #1479EF;
+            font-weight: 550;
+    }
+    .education .edu .one p {
+        font-size: 12px;
+        font-family: "Poppins", serif;
+        color: white;
+        font-weight: 400;
+    }
+         .education .edu .two h4 {
+            font-size: 26px;
+            font-family: "Poppins", serif;
+            color: #1479EF;
+            font-weight: 550;
+    }
+    .education .edu .two p {
+        font-size: 12px;
+        font-family: "Poppins", serif;
+        color: white;
+        font-weight: 400;
+    }
+           .education .edu .there h4 {
+            font-size: 26px;
+            font-family: "Poppins", serif;
+            color: #1479EF;
+            font-weight: 550;
+    }
+     .education .edu .there p {
+        font-size: 12px;
+        font-family: "Poppins", serif;
+        color: white;
+        font-weight: 400;
+    }
+    .education .edu .one span {
+        background-color: #053d39;
+        color: white;
+        position: absolute;
+        right: 108px;
+        bottom: -18px;
+        background: rgb(58, 116, 79);
+        background: linear-gradient(97deg, rgba(58, 116, 79, 1) 35%, rgba(97, 196, 133, 1) 100%);
+        font-family: "Poppins", serif;
+        font-size: 18px;
+        padding: 4px 18px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .education .edu .two span {
+        background-color: #053d39;
+        color: white;
+        position: absolute;
+        right: 108px;
+        bottom: -18px;
+        background: rgb(58, 116, 79);
+        background: linear-gradient(97deg, rgba(58, 116, 79, 1) 35%, rgba(97, 196, 133, 1) 100%);
+        font-family: "Poppins", serif;
+        font-size: 18px;
+        padding: 4px 18px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .education .edu .there span {
+        background-color: #053d39;
+        color: white;
+        position: absolute;
+        right: 108px;
+        bottom: -18px;
+        background: rgb(58, 116, 79);
+        background: linear-gradient(97deg, rgba(58, 116, 79, 1) 35%, rgba(97, 196, 133, 1) 100%);
+        font-family: "Poppins", serif;
+        font-size: 18px;
+        padding: 4px 18px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .education .heading h2 {
+        font-size: 24px;
+        font-weight: 600;
+        /* margin: -14px -14px; */
+        padding: 5px 5px;
+        font-family: "Poppins", serif;
+        color: #1479EF;
+        /* background: -webkit-linear-gradient(#32754a, #61c484);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent; */
+    }
+    /* .education {
+        padding-top: 30px;
+    } */
+    .education {
+        padding: 110px 0 !important;
+    }
+    .education .edu .one {
+        /* border: 4px solid rgb(13, 113, 72); */
+        list-style: none;
+        font-family: "Poppins", serif;
+        /* border-radius: 10px; */
+        font-size: 22px;
+        font-weight: 500;
+        margin-bottom: 35px !important;
+        width: 100%;
+        position: relative;
+    }
+    .education .edu .two {
+        /* border: 4px solid rgb(13, 113, 72); */
+        list-style: none;
+        font-family: "Poppins", serif;
+        /* border-radius: 10px; */
+        font-size: 22px;
+        font-weight: 500;
+        margin-bottom: 35px !important;
+        width: 100%;
+        position: relative;
+    }
+    .education .edu .there {
+        /* border: 4px solid rgb(13, 113, 72); */
+        list-style: none;
+        font-family: "Poppins", serif;
+        /* border-radius: 10px; */
+        font-size: 22px;
+        font-weight: 500;
+        width: 100%;
+        position: relative;
+    }
+    .education .edu h4 {
+        font-size: 22px;
+    }
+    .h5, h5 {
+        font-size: 1rem;
+    }
+    /* .works {
+        padding-top: 1px;
+    } */
+    .works {
+        padding: 10px 0 !important;
+    }
+    .works .tabs-menus a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+        font-family: "Poppins", serif;
+        font-size: 14px;
+        padding: 4px 10px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .works .heading h2 {
+        font-size: 24px;
+        font-weight: 600;
+        /* margin-bottom: -20px; */
+        /* padding: 10px 10px; */
+        /* padding-top: 15px; */
+        padding-bottom: 1px;
+        font-family: "Poppins", serif;
+        color: #1479EF;
+        /* background: -webkit-linear-gradient(#32754a, #61c484);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent; */
+    }
+    .works .more a {
+        text-decoration: none;
+        color: white;
+        background-color: #1479EF;
+        /* background: rgb(58, 116, 79);
+        background: linear-gradient(97deg, rgba(58, 116, 79, 1) 35%, rgba(97, 196, 133, 1) 100%); */
+        font-family: "Poppins", serif;
+        font-size: 12px;
+        padding: 5px 10px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .works {
+        padding-top: 50px 0 !important;
+        /* background-image: url(); */
+        width: 100%;
+    }
+    /* contact */
+    .contactnew .projecthnd h2 {
+        font-size: 45px;
+        text-align: center;
+        font-weight: 550;
+        margin-left: 0px;
+        -webkit-text-fill-color: transparent;
+        font-family: Poppins, serif;
+        background: linear-gradient(to right, rgb(20, 121, 239) 40px, rgb(22, 217, 252) 100%) text;
+    }
+    .contactnew {
+        /* background-color: rgb(2, 11, 21); */
+        /* width: 100%; */
+        /* padding: 40px 0px; */
+        padding-top: 40px;
+        padding-bottom: 90px;
+    }
+    .pt-5 {
+        padding-top: 1rem !important;
+    }
+    .contact .contactsub .msg-2 {
+        padding-top: 15px;
+    }
+    .contactnew .talkbutton a {
+        /* background-color: #1479EF;
+        color: white;
+        padding: 5px 0px;
+        /* font-size: 24px; */ 
+        text-decoration: none;
+        display: inline-flex;
+        -webkit-box-pack: center;
+        justify-content: center;
+        -webkit-box-align: center;
+        align-items: center;
+        font-size: 22px;
+        margin-left: 100px;
+        /* background-color: rgb(255, 109, 90); */
+        background-color: #1479EF;
+        color: rgb(255, 255, 255);
+        font-weight: 500;
+        cursor: pointer;
+        font-family: "Poppins", serif;
+        text-shadow: currentcolor 0px 40px 0px;
+        border-width: initial;
+        border-style: none;
+        border-color: initial;
+        border-image: initial;
+        outline: none;
+        padding: 8px 35px;
+        overflow: hidden;
+        border-radius: 10px;
+     }
+     .footerlast .navicationbuttons a {
+        color: white;
+        text-decoration: none;
+        font-size: 20px;
+        padding: 0 0px;
+     }
+     .footerlast {
+        /* background-color: #05111e; */
+        /* background-color: #051424; */
+        /* background-color: #05101c; */
+        background-color: #000912;
+        /* padding: 50px 0; */
+        /* padding-top: 60px; */
+     }
+        .footerlast .navication ul {
+        color: white;
+        text-align: center;
+        font-size: 16px;
+        font-family: "Poppins", serif;
+        padding: 3px;
+    }
+    /* .works .more a:hover {
+        background: rgb(20, 121, 239);
+        background: linear-gradient(94deg, rgba(20, 121, 239, 1) 35%, rgba(22, 217, 252, 1) 100%);
+        color: white;
+    } */
+    /* .works .tabs-menus a:hover {
+        color: rgb(255, 255, 255);
+        background: linear-gradient(94deg, rgb(20, 121, 239) 35%, rgb(22, 217, 252) 100%);
+    } */
+    /* .works .tabs-menus .li-one a {
+        color: rgb(255, 255, 255);
+        
+        background-color: #1479EF;
+    } */
+    /* .works .tabs-menus .li-two a {
+        color: rgb(255, 255, 255);
+        
+    } */
+    /* .works .tabs-menus .li-two a:hover {
+        background-color: #1479EF;
+    } */
+    .works .tabs-menus a {
+        color: white;
+    }
+    .works .more {
+        margin-top: -15px;
+    }
+    .works .tabs-menus {
+        padding: 5px 5px;
+    }
+    .works .one {
+        justify-content: center;
+        display: flex;
+    }
+    /* contact emil */
+    .emilmessage {
+        padding-top: 25px;
+    }
+    .bac .imagework-1 h4 {
+        position: absolute;
+        font-family: "Poppins", serif;
+        top: 20px;
+        right: 25px;
+        font-size: 7px;
+        font-weight: 200;
+        color: white;
+        padding: 5px 6px;
+        border: 1px solid white;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .bac .imagework-2 h4 {
+        position: absolute;
+        font-family: "Poppins", serif;
+        top: 20px;
+        right: 25px;
+        font-size: 7px;
+        font-weight: 200;
+        color: white;
+        padding: 5px 6px;
+        border: 1px solid white;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    .bac .imagework-3 h4 {
+        position: absolute;
+        font-family: "Poppins", serif;
+        top: 20px;
+        right: 25px;
+        font-size: 7px;
+        font-weight: 200;
+        color: white;
+        padding: 5px 6px;
+        border: 1px solid white;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+    }
+    /* all right */
+    .allright p {
+        color: rgb(189, 189, 189);
+        font-size: 12px;
+        font-family: "Poppins", serif;
+        padding-top: 15px;
+    }
+    /* .works .Designs .bac .imagework-1 img {
+        padding: 10px 0 !important;
+    } */
+    /* .heading-1 .heading h2 {
+        font-size: 24px;
+        font-weight: 600;
+        font-family: "Poppins", serif;
+        background: -webkit-linear-gradient(#32754a, #61c484);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    } */
+    .heading-1 .heading h2 {
+        font-size: 24px;
+        font-weight: 600;
+        padding-top: 35px;
+        font-family: "Poppins", serif;
+        /* background: -webkit-linear-gradient(#32754a, #61c484);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent; */
+        color: #1479EF;
+    }
+    .heading-1 {
+        padding-top: 20px;
+    }
+}
+/* marquee */
+.marquee h1 {
+    font-size: 26px;
+    font-family: "Poppins", serif;
+    display: inline-block;
+    margin-right: 50px;
+    padding-top: 10px;
+  }
+/* design page layout center */
+.Designs.active {
+    display: block;
+    /* gap: 10px; */
+    margin-right: -40px;
+}
+.Devolopment.active {
+    display: block;
+    margin-right: -40px;
+}
+.wireframes.active {
+    display: block;
+    margin-right: -40px;
+}
+/* maouse curosor */
+
+/* custom back butto style */
+/* .dentalwebb .button a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-family: "Poppins", serif;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: rgb(0, 0, 0);
+    padding: 12px 12px;
+    border-radius: 30px;
+}
+.dentalwebb .button a i {
+    margin-right: 12px;
+    font-size: 15px;
+    padding-top: 20px;
+} */
+
+/* morepage */
+/* rentcar app */
+/* .rentimg img {
+    width: 100%;
+}
+.rentimg {
+    padding-bottom: 20px;
+} */
+ /* .cursor {
+    display: none;
+ } */
+   

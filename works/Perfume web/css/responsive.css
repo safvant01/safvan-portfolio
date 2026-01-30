@@ -1,0 +1,107 @@
+@media (max-width:600px) {
+    .header .button a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+        background-color: white;
+        padding: 8px 30px;
+        border-radius: 5px;
+        font-family: "Poppins", serif;
+        display: none;
+    }
+    .header .navbar-brand img {
+        width: 50%;
+    }
+    .bannar .content h2 {
+        font-size: 45px;
+        color: white;
+        text-align: center;
+        padding-top: 230px;
+        font-family: "Poppins", serif;
+        font-weight: 150;
+    }
+    .bannar .content h3 {
+        font-size: 22px;
+        color: white;
+        text-align: center;
+        /* padding-top: 330px; */
+        font-family: "Poppins", serif;
+        font-weight: 250;
+    }
+    .feachers .heading h2 {
+        font-size: 34px;
+        font-weight: 350;
+        font-family: "Poppins", serif;
+    }
+    .feachers .heading p {
+        font-size: 14px;
+        font-family: "Poppins", serif;
+    }
+    .feachers .image {
+        /* margin-left: 200px; */
+        /* padding-top: 80px; */
+        margin-left: 0;
+        margin-top: 5px;
+    }
+    .feachers .points {
+        margin-top: 30px;
+        margin-right: 10px;
+    }
+    .feimg2 .text2 {
+        margin-left: 5px;
+    }
+    .feimg2 {
+        padding: 0px 0px;
+        background-color: #faf5fc;
+    }
+    .feimg2 .image img {
+        width: 100%;
+        border-radius: 10px;
+        margin-top: 25px;
+    }
+    .feimg2 .image {
+        margin-left: 0;
+    }
+    .contact .conimg img {
+        width: 75%;
+        border-radius: 15px;
+        margin-left: 0;
+    }
+    .contact .conimg h2 {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        color: white;
+        font-family: "Poppins", serif;
+        font-size: 20px;
+        font-weight: 300;
+        margin-left: 2px;
+    }
+    .aboutus .points h2 {
+        font-size: 45px;
+        font-weight: 300;
+        font-family: "Poppins", serif;
+        margin-top: 20px;
+    }
+    .aboutus .points2 {
+        margin-top: 70px;
+    }
+    .contact .message h2 {
+        font-size: 35px;
+        font-family: "Poppins", serif;
+        font-weight: 300;
+        margin-top: 20px;
+    }
+    .contact .message p {
+        font-size: 14px;
+        font-family: "Poppins", serif;
+    }
+    .aboutus .points p {
+        font-family: "Poppins", serif;
+        font-size: 14px;
+    }
+    .feimg2 .text2 img {
+        margin-top: 25px;
+        width: 38%;
+    }
+
+}

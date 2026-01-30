@@ -1,0 +1,183 @@
+/* .cursor {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #1479EF;
+    border-radius: 50%;
+    position: absolute;
+    transition-duration: 200ms;
+    transition-timing-function: ease-out;
+    animation: cursorAnim .5s infinite alternate;
+    pointer-events: none;
+}
+
+.cursor::after {
+    content: "";
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    border: 8px solid #1479EF;
+    border-radius: 50%;
+    opacity: .5;
+    top: 0px;
+    left: 0px;
+    animation: cursorAnim2 .5s infinite alternate;
+}
+
+@keyframes cursorAnim {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(.7);
+    }
+}
+
+@keyframes cursorAnim2 {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(.4);
+    }
+}
+
+@keyframes cursorAnim3 {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(3);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 0;
+    }
+}
+
+.expand {
+    animation: cursorAnim3 .5s forwards;
+    border: 1px solid #1479EF;
+} */
+ /* 2 */
+ *:before, *:after {
+  box-sizing: border-box;
+}
+
+/* body {
+  background: #282a2c;
+} */
+
+.scroll_down_content {
+  position: relative;
+  padding: 50px 0;
+  height: 190px;
+}
+
+.scroll_down_content .mouse {
+  position: absolute;
+  left: 50%;
+  bottom: 48px;
+  width: 28px;
+  height: 90px;
+  transform: translateX(-50%);
+}
+.scroll_down_content .mouse:before, .scroll_down_content .mouse:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+}
+.scroll_down_content .mouse:before {
+  top: 10px;
+  width: 4px;
+  height: 5px;
+  transform: translateX(-50%);
+  background: #fff;
+  border-radius: 2px;
+  animation: scrolling 3s infinite ease-in-out;
+}
+.scroll_down_content .mouse:after {
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 48px;
+  border-radius: 16px;
+  border: 2px solid #fff;
+}
+@keyframes scrolling {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+    top: 10px;
+    height: 5px;
+  }
+  40% {
+    top: 10px;
+    height: 20px;
+  }
+  50% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0;
+    top: 25px;
+    height: 5px;
+  }
+  100% {
+    opacity: 0;
+    top: 14px;
+  }
+}
+.scroll_down_content .mouse .arrow {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  border-radius: 2px;
+  width: 8px;
+  height: 8px;
+}
+.scroll_down_content .mouse .arrow:nth-child(1) {
+  top: 56px;
+  animation: arrowone 3s infinite;
+}
+.scroll_down_content .mouse .arrow:nth-child(2) {
+  top: 68px;
+  animation: arrowtwo 3s infinite;
+}
+@keyframes arrowone {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 0;
+  }
+  65% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes arrowtwo {
+  0% {
+    opacity: 0;
+  }
+  60% {
+    opacity: 0;
+  }
+  75% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
